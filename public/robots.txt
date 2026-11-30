@@ -1,5 +1,5 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
 
-sitemap: https://portfolio.devoxsec.com/sitemap.xml
+Sitemap: https://portfolio.devoxsec.com/sitemap.xml

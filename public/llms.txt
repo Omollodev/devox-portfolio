@@ -1,0 +1,33 @@
+# Devox Omollo
+
+> Devox Otieno Omollo is a full-stack developer, DevSecOps engineer and security researcher based in Ruiru, Kiambu, Kenya. He runs DevoxSec Technologies (https://devoxsec.com/), a software development and security company. This is his portfolio: https://portfolio.devoxsec.com/
+
+He builds full-stack applications, ships them through CI/CD, and reviews them for security with black-box and white-box testing. He is an active bug bounty hunter on Bugcrowd, working on web applications and Android APKs.
+
+## Skills
+
+- Full-stack development: Python (Django with Bootstrap), React, React Native with Expo and EAS, MERN and PERN stacks, Java
+- Databases: PostgreSQL, MongoDB, SQL, SQLite
+- DevSecOps: Git and GitHub, CI/CD pipelines, Docker, Kubernetes, Linux
+- Security review: black-box testing of web apps and Android APKs, white-box code and configuration review, OWASP Top 10, Burp Suite and Caido, bug bounty research
+
+## Live projects
+
+- [Online Voting System](https://voting.devoxsec.com/): online voting for KCA University student elections. Students register with their university email and verify their phone number by SMS OTP before voting; admins manage positions, candidates and results. Django, PostgreSQL on Supabase, deployed on Vercel.
+- [Bluebird Hotel Management System](https://bluebird-hotel.up.railway.app/): hotel website with rooms, amenities, online bookings and a staff back office. Django, Bootstrap 5, PostgreSQL.
+- [DevoxSec Technologies website](https://devoxsec.com/): company website for DevoxSec Technologies.
+
+## Other projects (source on GitHub)
+
+- [Car Wash Management System](https://github.com/Omollodev/car-detailing-workflow-management-system): customer registration, service tracking, payment processing and an admin dashboard.
+- [Repair Job Tracker](https://github.com/Omollodev/repair-job-tracker): repair job tracking for service centres (devices, status, invoices). React, Django, SQLite, Bootstrap, Chart.js.
+- [Legacy Core Banking System](https://github.com/Omollodev/Mobile-Loan-App): core banking simulation with account management and transaction processing. Java, Spring Boot, MySQL, Thymeleaf.
+
+## Contact
+
+- Email: info@devoxsec.com
+- Phone: +254 713 318 602
+- GitHub: https://github.com/Omollodev
+- LinkedIn: https://www.linkedin.com/in/devox-omollo-7452b928b/
+- Bugcrowd: https://bugcrowd.com/h/Th4_Hunt3r
+- Resume (PDF): https://portfolio.devoxsec.com/Devox_Omollo_CV.pdf

@@ -11,6 +11,11 @@
   --coral: #e8473c;
   --coral-dark: #cf3428;
   --coral-soft: #fdeceb;
+  /* Coral for text and for white-on-coral buttons: a shade darker than the
+     brand coral so it passes WCAG AA (4.5:1) on white, --bg-soft and --coral-soft. */
+  --coral-text: #c4352a;
+  --coral-button: #cf3428;
+  --coral-button-hover: #b42c21;
   --indigo: #4b3bf0;
   --shadow-color: rgba(27, 31, 59, 0.12);
   --font-display: "Rubik", "Plus Jakarta Sans", sans-serif;
@@ -29,6 +34,7 @@
   --muted-soft: #767c99;
   --line: #2a2f3d;
   --coral-soft: rgba(232, 71, 60, 0.14);
+  --coral-text: #f06b61;
   --shadow-color: rgba(0, 0, 0, 0.45);
 }
 
@@ -40,7 +46,7 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 86px; }
 :focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
 
 /* Cards pick up the company card look: soft border and shadow */
@@ -55,3 +61,8 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Theme toggle shows the icon for the mode you would switch to */
+.theme-icon-light { display: none; }
+:root[data-theme="dark"] .theme-icon-light { display: inline; }
+:root[data-theme="dark"] .theme-icon-dark { display: none; }

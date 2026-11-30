@@ -7,11 +7,11 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer-inner">
-        <a className="footer-brand" href="https://www.devoxsec.com" target="_blank" rel="noopener noreferrer">
-          <Logo size={28} />
+        <a className="footer-brand" href="https://devoxsec.com/" target="_blank" rel="noopener noreferrer">
+          <Logo size={28} decorative />
           <span>DevoxSec Technologies</span>
         </a>
-        <p>&copy; {year} Devox Omollo. All rights reserved.</p>
+        <p suppressHydrationWarning>&copy; {year} Devox Omollo. All rights reserved.</p>
       </div>
     </footer>
   );

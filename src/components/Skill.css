@@ -48,7 +48,7 @@
 }
 
 .skill-card h3 {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 1.1rem;
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
