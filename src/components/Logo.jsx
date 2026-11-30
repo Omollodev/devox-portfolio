@@ -1,14 +1,15 @@
 import React from "react";
 
 /* Broken D mark. The D follows the theme text colour; the coral arc stays. */
-function Logo({ size = 40 }) {
+function Logo({ size = 40, decorative = false }) {
   return (
     <svg
       viewBox="20 6 96 100"
       width={size}
       height={size * 1.04}
-      role="img"
-      aria-label="DevoxSec logo"
+      {...(decorative
+        ? { "aria-hidden": "true", focusable: "false" }
+        : { role: "img", "aria-label": "DevoxSec logo" })}
     >
       <path
         d="M56 24H30v72h26c20 0 33-10 38-26"
