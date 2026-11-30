@@ -2,17 +2,39 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link
-      rel="icon"
-      href="/favicon.svg"
-      type="image/svg+xml"
-    />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Devox Omollo | Full-Stack Developer &amp; Security Researcher</title>
+    <meta
+      name="description"
+      content="Devox Otieno Omollo, founder of DevoxSec Technologies: full-stack developer (Django, React, React Native, MERN/PERN, Java), DevSecOps engineer and security researcher doing black-box and white-box reviews and bug bounty work on web apps and Android APKs."
+    />
+    <meta name="author" content="Devox Otieno Omollo" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://portfolio.devoxsec.com/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly summary" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts: preconnect, then load the stylesheet without blocking render -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rubik:wght@400;500;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rubik:wght@400;500;700&display=swap"
+      />
+    </noscript>
+
     <script>
       try {
         var t = localStorage.getItem("devoxsec-theme");
@@ -21,104 +43,135 @@
       } catch (e) {}
     </script>
 
-    <!-- Primary SEO -->
-    <title>Devox - Portfolio</title>
-    <meta
-      name="description"
-      content="Devox Otieno Omollo is a Security researcher, and full-stack developer offering full-stack development (Django, React, React Native, MERN/PERN, Java), DevSecOps and black-box and white-box security reviews, with active bug bounty research on web applications and Android APKs."
-    />
-    <meta
-      name="keywords"
-      content="Devox Omollo, security researcher, full-stack developer, Django, React Native, MERN stack, PERN stack, Java, DevSecOps, Docker, Kubernetes, CI/CD, black-box testing, white-box testing, Android APK security"
-    />
-    <meta name="author" content="Devox Otieno Omollo" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://portfolio.devoxsec.com/" />
+    <!-- Google Analytics 4 (DevoxSec). gtag calls are queued now; gtag.js is
+         only fetched on first interaction or 3.5 s after load, so it stays off
+         the critical path. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-BT9N3VD485");
+      (function () {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart", "mousemove"];
+        function load() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { window.removeEventListener(e, load); });
+          var s = document.createElement("script");
+          s.async = true;
+          s.src = "https://www.googletagmanager.com/gtag/js?id=G-BT9N3VD485";
+          document.head.appendChild(s);
+        }
+        events.forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener("load", function () { setTimeout(load, 3500); });
+      })();
+    </script>
 
-    <!-- Open Graph / Facebook / LinkedIn -->
-    <meta property="og:type" content="website" />
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://portfolio.devoxsec.com/" />
-    <meta property="og:site_name" content="Devox Omollo Portfolio" />
-    <meta
-      property="og:title"
-      content="Devox Omollo | Secuirty Researcher & Full-Stack Developer"
-    />
+    <meta property="og:site_name" content="Devox Omollo" />
+    <meta property="og:title" content="Devox Omollo | Full-Stack Developer &amp; Security Researcher" />
     <meta
       property="og:description"
-      content="Security researcher, and full-stack developer offering full-stack development (Django, React, React Native, MERN/PERN, Java), DevSecOps and black-box and white-box security reviews, with active bug bounty research on web applications and Android APKs."
+      content="Full-stack developer, DevSecOps engineer and security researcher. Founder of DevoxSec Technologies. Live projects, skills and contact details."
     />
-    <meta
-      property="og:image"
-      content="https://portfolio.devoxsec.com/og-image.jpg"
-    />
+    <meta property="og:image" content="https://portfolio.devoxsec.com/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Devox Omollo portfolio: full-stack developer and security researcher" />
     <meta property="og:locale" content="en_KE" />
+    <meta property="profile:first_name" content="Devox" />
+    <meta property="profile:last_name" content="Omollo" />
 
-    <!-- Twitter Card -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Devox Omollo | DevSecOps Engineer & Full-Stack Developer"
-    />
+    <meta name="twitter:title" content="Devox Omollo | Full-Stack Developer &amp; Security Researcher" />
     <meta
       name="twitter:description"
-      content="Security researcher, and full-stack developer offering full-stack development (Django, React, React Native, MERN/PERN, Java), DevSecOps and black-box and white-box security reviews, with active bug bounty research on web applications and Android APKs."
+      content="Full-stack developer, DevSecOps engineer and security researcher. Founder of DevoxSec Technologies. Live projects, skills and contact details."
     />
-    <meta|
-      name="twitter:image"
-      content="https://portfolio.devoxsec.com/og-image.jpg"
-    />
+    <meta name="twitter:image" content="https://portfolio.devoxsec.com/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Devox Omollo portfolio: full-stack developer and security researcher" />
 
-    <link
-      rel="apple-touch-icon"
-      href="/favicon.svg"
-      type="image/svg+xml"
-    />
-    <link rel="manifest" href="/public/manifest.json" />
-
-    <!-- Structured Data -->
+    <!-- Structured data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Devox Otieno Omollo",
-        "alternateName": "Devox Omollo",
-        "url": "https://portfolio.devoxsec.com/",
-        "image": "https://portfolio.devoxsec.com/og-image.jpg",Security researcher, and full-stack developer offering full-stack development (Django, React, React Native, MERN/PERN, Java), DevSecOps and black-box and white-box security reviews, with active bug bounty research on web applications and Android APKs.
-        "jobTitle": "Full-Stack Developer and DevSecOps Engineer",
-        "description": "Security researcher, and full-stack developer offering full-stack development (Django, React, React Native, MERN/PERN, Java), DevSecOps and black-box and white-box security reviews, with active bug bounty research on web applications and Android APKs.",
-        "email": "mailto:info@devoxsec.com",
-        "telephone": "+254713318602",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Ruiru",
-          "addressRegion": "Kiambu",
-          "addressCountry": "KE"
-        },
-        "sameAs": [
-          "https://github.com/Omollodev",
-          "https://www.linkedin.com/in/devox-omollo-7452b928b/",
-          "https://bugcrowd.com/h/Th4_Hunt3r"
-        ],
-        "knowsAbout": [
-          "DevSecOps",
-          "Black-box and White-box Security Testing",
-          "Web Application Security",
-          "Android APK Security",
-          "Django",
-          "React and React Native",
-          "MERN and PERN Stack Development",
-          "Java",
-          "Docker and Kubernetes",
-          "CI/CD Pipelines"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://portfolio.devoxsec.com/#person",
+            "name": "Devox Otieno Omollo",
+            "alternateName": "Devox Omollo",
+            "url": "https://portfolio.devoxsec.com/",
+            "image": "https://portfolio.devoxsec.com/og-image.jpg",
+            "jobTitle": "Full-Stack Developer, DevSecOps Engineer and Security Researcher",
+            "description": "Full-stack developer (Django, React, React Native, MERN/PERN, Java), DevSecOps engineer and security researcher doing black-box and white-box security reviews, with bug bounty research on web applications and Android APKs.",
+            "email": "mailto:info@devoxsec.com",
+            "telephone": "+254713318602",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Ruiru",
+              "addressRegion": "Kiambu",
+              "addressCountry": "KE"
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "@id": "https://devoxsec.com/#organization",
+              "name": "DevoxSec Technologies",
+              "url": "https://devoxsec.com/"
+            },
+            "sameAs": [
+              "https://github.com/Omollodev",
+              "https://www.linkedin.com/in/devox-omollo-7452b928b/",
+              "https://bugcrowd.com/h/Th4_Hunt3r"
+            ],
+            "knowsAbout": [
+              "Full-stack web development",
+              "Django",
+              "React",
+              "React Native",
+              "MERN and PERN stacks",
+              "Java",
+              "PostgreSQL",
+              "DevSecOps",
+              "Docker",
+              "Kubernetes",
+              "CI/CD pipelines",
+              "Black-box and white-box security testing",
+              "Web application security",
+              "Android APK security",
+              "Bug bounty research"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://portfolio.devoxsec.com/#website",
+            "url": "https://portfolio.devoxsec.com/",
+            "name": "Devox Omollo",
+            "inLanguage": "en",
+            "author": { "@id": "https://portfolio.devoxsec.com/#person" },
+            "publisher": { "@id": "https://devoxsec.com/#organization" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://portfolio.devoxsec.com/#profile",
+            "url": "https://portfolio.devoxsec.com/",
+            "name": "Devox Omollo | Full-Stack Developer & Security Researcher",
+            "isPartOf": { "@id": "https://portfolio.devoxsec.com/#website" },
+            "mainEntity": { "@id": "https://portfolio.devoxsec.com/#person" }
+          }
         ]
       }
     </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-      <script type="module" src="/src/index.jsx"></script>
+    <script type="module" src="/src/index.jsx"></script>
   </body>
 </html>
