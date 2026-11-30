@@ -28,7 +28,7 @@
 }
 
 .hero-greeting {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 1.2rem;
   margin-bottom: 1rem;
   letter-spacing: 1px;
@@ -90,7 +90,7 @@
 
 .btn-secondary {
   background: transparent;
-  color: var(--coral);
+  color: var(--coral-text);
   border: 2px solid var(--coral);
 }
 
@@ -113,7 +113,7 @@
 }
 
 .social-link:hover {
-  color: var(--coral);
+  color: var(--coral-text);
 }
 
 /* RIGHT COLUMN - Profile Image Styles */
@@ -148,7 +148,7 @@
 }
 
 .placeholder-text {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 1.2rem;
   font-weight: 500;
 }
@@ -249,6 +249,20 @@
 .profile-placeholder, .profile-image { background: var(--surface); }
 .btn-primary { border-radius: 10px; box-shadow: 0 12px 24px -12px rgba(232, 71, 60, 0.6); }
 .btn-secondary { border-radius: 10px; color: var(--ink); border-color: var(--line); }
-.btn-secondary:hover { border-color: var(--coral); color: var(--coral); background: var(--coral-soft); }
+.btn-secondary:hover { border-color: var(--coral); color: var(--coral-text); background: var(--coral-soft); }
 .hero-greeting { font-weight: 600; }
 @media (max-width: 968px) { .hero-image { order: 1; } .hero-content { order: 2; } }
+
+/* Accessibility and conversion pass */
+.btn-primary { background: var(--coral-button); color: #fff; border: 2px solid transparent; }
+.btn-primary:hover { background: var(--coral-button-hover); }
+.hero-buttons { flex-wrap: wrap; }
+.hero-social { flex-wrap: wrap; gap: 0.25rem 1rem; }
+.social-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.25rem; }
+@media (max-width: 968px) { .hero-social { justify-content: center; } }
+@media (max-width: 480px) {
+  .hero-container { padding: 0 1rem; }
+  .btn-primary, .btn-secondary { width: 100%; max-width: 280px; box-sizing: border-box; }
+}
+/* The fixed navbar is 86px tall (70px + padding); keep the hero clear of it */
+.hero { padding-top: 86px; }
