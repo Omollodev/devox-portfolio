@@ -29,7 +29,7 @@
 }
 
 .highlight {
-  color: var(--coral);
+  color: var(--coral-text);
 }
 
 /* Logo Image Styles */
@@ -58,7 +58,7 @@
 }
 
 .nav-item a:hover {
-  color: var(--coral);
+  color: var(--coral-text);
 }
 
 /* Mobile Menu Icon */
@@ -132,14 +132,14 @@
 .nav-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .nav-brand-text b { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; }
 .nav-brand-text small { font-size: 0.68rem; color: var(--muted); }
-.nav-item a:hover, .nav-item a.active { color: var(--coral); }
+.nav-item a:hover, .nav-item a.active { color: var(--coral-text); }
 .theme-toggle {
   order: 3; margin-left: 1rem;
   width: 38px; height: 38px; border-radius: 50%;
   border: 1px solid var(--line); background: var(--surface); color: var(--ink);
   font-size: 1.05rem; cursor: pointer; line-height: 1;
 }
-.theme-toggle:hover { border-color: var(--coral); color: var(--coral); }
+.theme-toggle:hover { border-color: var(--coral); color: var(--coral-text); }
 .nav-menu { margin: 0; padding: 0; }
 .navbar { box-shadow: 0 1px 0 var(--line); border-bottom: 0; }
 @media (max-width: 768px) { .nav-brand-text small { display: none; } }
@@ -147,3 +147,23 @@
 .nav-menu { order: 2; margin-left: auto; }
 .menu-icon { order: 4; margin-left: 1rem; }
 @media (max-width: 768px) { .theme-toggle { margin-left: auto; } }
+
+/* Menu button is a real <button> with a 44px tap target */
+.menu-icon {
+  background: none; border: 0; padding: 0; color: inherit;
+  width: 44px; height: 44px; align-items: center; justify-content: center;
+}
+.menu-icon .hamburger { display: block; }
+@media (max-width: 768px) {
+  .menu-icon { display: flex; margin-left: 0.25rem; }
+  .theme-toggle { width: 44px; height: 44px; }
+  .nav-menu { visibility: hidden; }
+  .nav-menu.active { visibility: visible; }
+  .nav-item a { display: inline-block; padding: 0.5rem 1rem; }
+}
+.nav-menu { align-items: center; }
+.nav-item a.nav-cta {
+  display: inline-block; background: var(--coral-button); color: #fff;
+  padding: 0.5rem 1.1rem; border-radius: 10px; font-weight: 600;
+}
+.nav-item a.nav-cta:hover { background: var(--coral-button-hover); color: #fff; }

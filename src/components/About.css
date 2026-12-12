@@ -55,7 +55,7 @@
 }
 
 .highlight {
-  color: var(--coral);
+  color: var(--coral-text);
   font-weight: 500;
 }
 
@@ -67,7 +67,7 @@
 }
 
 .about-education h3 {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 1.3rem;
   margin-bottom: 1.2rem;
 }
@@ -109,7 +109,7 @@
 }
 
 .fact-card h3 {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 1.2rem;
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
@@ -134,7 +134,7 @@
 }
 
 .fact-label {
-  color: var(--coral);
+  color: var(--coral-text);
   font-weight: 500;
   display: inline-block;
   min-width: 100px;
