@@ -38,7 +38,7 @@
 }
 
 .contact-link {
-  color: var(--coral);
+  color: var(--coral-text);
   border: 1px solid rgba(232, 71, 60, 0.4);
   border-radius: 6px;
   padding: 0.7rem 1.4rem;
@@ -63,3 +63,6 @@
     font-size: 2rem;
   }
 }
+
+.contact-cta { margin-bottom: 1.5rem; }
+.contact-links { padding: 0 1rem; }

@@ -16,5 +16,5 @@
 }
 .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
 .footer-brand { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-family: var(--font-display); font-weight: 700; }
-.footer-brand:hover { color: var(--coral); }
+.footer-brand:hover { color: var(--coral-text); }
 .footer p { margin: 0; }

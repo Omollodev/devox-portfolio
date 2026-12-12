@@ -1,5 +1,7 @@
 import React from "react";
-import profilePic from "../assests/images/developer-potrait.jpg";
+import portrait320 from "../assests/images/optimized/developer-portrait-320.webp";
+import portrait480 from "../assests/images/optimized/developer-portrait-480.webp";
+import portrait700 from "../assests/images/optimized/developer-portrait-700.webp";
 import "./Hero.css";
 
 function Hero() {
@@ -22,7 +24,10 @@ function Hero() {
               Bugcrowd, working across web applications and Android APKs.
             </p>
             <div className="hero-buttons">
-              <a href="#projects" className="btn-primary">
+              <a href="#contact" className="btn-primary">
+                Hire Me
+              </a>
+              <a href="#projects" className="btn-secondary">
                 View Projects
               </a>
               <a
@@ -59,7 +64,7 @@ function Hero() {
               >
                 Bugcrowd
               </a>
-              <a href="https://www.devoxsec.com" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://devoxsec.com/" target="_blank" rel="noopener noreferrer" className="social-link">
                 DevoxSec Technologies
               </a>
               <a href="mailto:devoxomollo@gmail.com" className="social-link">
@@ -71,13 +76,17 @@ function Hero() {
           {/* RIGHT COLUMN - Profile Picture */}
           <div className="hero-image">
             <div className="image-wrapper">
-              {
-                <img
-                  src={profilePic}
-                  alt="Devox Omollo"
-                  className="profile-image"
-                />
-              }
+              <img
+                src={portrait480}
+                srcSet={`${portrait320} 320w, ${portrait480} 480w, ${portrait700} 700w`}
+                sizes="(max-width: 968px) 240px, 340px"
+                width="700"
+                height="700"
+                alt="Devox Omollo at his desk"
+                className="profile-image"
+                fetchPriority="high"
+                decoding="async"
+              />
             </div>
           </div>
         </div>

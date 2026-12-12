@@ -56,7 +56,7 @@
 .project-categories {
   display: inline-blok;
   background: var(--coral-soft);
-  color: var(--coral);
+  color: var(--coral-text);
   padding: 0.2rem 0.8rem;
   border-radius: 20px;
   font-size: 0.8rem;
@@ -89,7 +89,7 @@
 }
 
 .project-link {
-  color: var(--coral);
+  color: var(--coral-text);
   text-decoration: none;
   font-size: 0.9rem;
   transition: color 0.3s ease;
@@ -111,7 +111,7 @@
 .category-btn {
   background: transparent;
   border: 1px solid var(--coral);
-  color: var(--coral);
+  color: var(--coral-text);
   padding: 0.5rem 1.2rem;
   border-radius: 30px;
   cursor: pointer;
@@ -138,7 +138,7 @@
 }
 
 .project-features h4 {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 0.8rem;
   margin-bottom: 0.5rem;
   text-transform: uppercase;
@@ -226,7 +226,7 @@
 .show-more-btn {
   background: transparent;
   border: 1px solid var(--coral);
-  color: var(--coral);
+  color: var(--coral-text);
   padding: 0.7rem 2rem;
   border-radius: 30px;
   cursor: pointer;
@@ -262,4 +262,15 @@
   .section-title {
     font-size: 2rem;
   }
+}
+
+/* Cards beyond the first row are in the HTML but hidden until "Show More" */
+.project-card[hidden] { display: none; }
+.category-btn { min-height: 44px; }
+.category-btn.active { background: var(--coral-button); border-color: var(--coral-button); color: #fff; }
+.project-link { display: inline-flex; align-items: center; min-height: 44px; }
+.project-link-live { font-weight: 600; }
+@media (max-width: 480px) {
+  .projects-container { padding: 0 1rem; }
+  .projects-grid { grid-template-columns: 1fr; }
 }
