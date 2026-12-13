@@ -28,7 +28,7 @@ function Navbar() {
     <nav className="navbar" aria-label="Main">
       <div className="nav-container">
         <a href="#hero" className="nav-brand">
-          <Logo size={34} decorative />
+          <Logo size={40} decorative />
           <span className="nav-brand-text">
             <b>Devox Omollo</b>
             <small>Developer &amp; Security</small>
