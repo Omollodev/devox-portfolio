@@ -2,8 +2,17 @@
   "short_name": "Devox Omollo",
   "name": "Devox Omollo | Full-Stack Developer & Security Researcher",
   "icons": [
-    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
-    { "src": "/favicon.ico", "type": "image/x-icon", "sizes": "48x48" }
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/logo-dark.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
   ],
   "start_url": "/",
   "display": "standalone",
