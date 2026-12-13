@@ -274,3 +274,5 @@
   .projects-container { padding: 0 1rem; }
   .projects-grid { grid-template-columns: 1fr; }
 }
+
+.project-status { display: inline-block; align-self: flex-start; margin: 0 0 0.6rem; padding: 0.15em 0.75em; border-radius: 100px; background: var(--coral-soft, rgba(232, 71, 60, 0.12)); color: var(--coral-text, #cf3428); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; }
