@@ -24,6 +24,12 @@ import bluebird960 from "../assests/images/optimized/bluebird-hotel-960.webp";
 import devoxsec480 from "../assests/images/optimized/devoxsec-website-480.webp";
 import devoxsec640 from "../assests/images/optimized/devoxsec-website-640.webp";
 import devoxsec960 from "../assests/images/optimized/devoxsec-website-960.webp";
+import nutriscribe480 from "../assests/images/optimized/nutriscribe-480.webp";
+import nutriscribe640 from "../assests/images/optimized/nutriscribe-640.webp";
+import nutriscribe960 from "../assests/images/optimized/nutriscribe-960.webp";
+import dvs480 from "../assests/images/optimized/dvs-480.webp";
+import dvs640 from "../assests/images/optimized/dvs-640.webp";
+import dvs960 from "../assests/images/optimized/dvs-960.webp";
 
 // Resized WebP screenshots: a small and a large variant, plus the intrinsic
 // size of the large one so the browser can reserve space before it loads.
@@ -42,6 +48,8 @@ const bankingImg = img(banking480, banking640, banking830, 830, 830, 514);
 const votingImg = img(voting480, voting640, voting960, 960, 960, 540);
 const bluebirdImg = img(bluebird480, bluebird640, bluebird960, 960, 960, 493);
 const devoxsecImg = img(devoxsec480, devoxsec640, devoxsec960, 960, 960, 540);
+const nutriscribeImg = img(nutriscribe480, nutriscribe640, nutriscribe960, 960, 960, 540);
+const dvsImg = img(dvs480, dvs640, dvs960, 960, 960, 540);
 
 const projects = [
   {
@@ -59,10 +67,42 @@ const projects = [
     title: "Bluebird Hotel Management System",
     category: "Full-Stack Application",
     description:
-      "Hotel website and management system with rooms, amenities, online bookings and a staff back office. Built with Django, Bootstrap 5 and PostgreSQL.",
+      "Online booking and management system for BlueBird Hotel in Nairobi: live room availability, payment by M-Pesa, card or at the hotel, and a staff back office. Built with Django, Bootstrap 5 and PostgreSQL.",
     technologies: ["Django", "Bootstrap 5", "PostgreSQL"],
-    live: "https://bluebird-hotel.up.railway.app/",
+    live: "https://bluebird.devoxsec.com/",
     image: bluebirdImg,
+  },
+  {
+    id: 9,
+    title: "NutriScribe",
+    category: "Mobile & Web App",
+    description:
+      "A health-monitoring app that suggests meals from what is in your pantry. Use it in the browser or install the Android app.",
+    technologies: ["React Native", "REST API"],
+    live: "https://app.nutriscribe.devoxsec.com/",
+    apk: "https://app.nutriscribe.devoxsec.com/downloads/nutriscribe.apk",
+    image: nutriscribeImg,
+  },
+  {
+    id: 2,
+    title: "Unit Registration System (Zetech University)",
+    category: "Inventory & Tracking System",
+    description:
+      "Student unit registration for Zetech University: a web admin dashboard, an Express API and an Android app that scans QR codes.",
+    technologies: ["React", "TypeScript", "Express", "Android"],
+    github: "https://github.com/Omollodev/barcode-registration-system.git",
+    live: "https://portal.devoxsec.com/",
+    image: barcodeImg,
+  },
+  {
+    id: 10,
+    title: "DVS Contributions System",
+    category: "Full-Stack Application",
+    description:
+      "Digital Voluntary Contributions System for Harambee, welfare and group fundraising in Kenya, with M-Pesa payments. Launching soon at dvs.devoxsec.com.",
+    technologies: ["Django", "PostgreSQL", "React", "Flutter"],
+    status: "Coming soon",
+    image: dvsImg,
   },
   {
     id: 8,
@@ -83,17 +123,6 @@ const projects = [
       "https://github.com/Omollodev/car-detailing-workflow-management-system.git",
     live: "#",
     image: carWashImg,
-  },
-  {
-    id: 2,
-    title: "Barcode-Based Unit Registration System",
-    category: "Inventory & Tracking System",
-    description:
-      "A barcode scanning and registration system for tracking units/items with complete audit trail.",
-    technologies: ["React", "Python", "Flask", "PostgreSQL"],
-    github: "https://github.com/Omollodev/barcode-registration-system.git",
-    live: "#",
-    image: barcodeImg,
   },
   {
     id: 3,
@@ -134,7 +163,7 @@ function Projects() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [showAll, setShowAll] = useState(false);
 
-  const INITIAL_VISIBLE = 3; // matches one row on desktop (3-column grid)
+  const INITIAL_VISIBLE = 6; // two rows on desktop (3-column grid)
 
   const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
@@ -207,6 +236,9 @@ function Projects() {
                   <h3 className="project-title">{project.title}</h3>
                   <span className="project-category">{project.category}</span>
                 </div>
+                {project.status && (
+                  <p className="project-status">{project.status}</p>
+                )}
 
                 <p className="project-description">{project.description}</p>
 
@@ -231,6 +263,16 @@ function Projects() {
                       aria-label={`Live site: ${project.title} (opens in a new tab)`}
                     >
                       Live site →
+                    </a>
+                  )}
+                  {project.apk && (
+                    <a
+                      href={project.apk}
+                      rel="noopener noreferrer"
+                      className="project-link"
+                      aria-label={`Download the ${project.title} Android app (APK)`}
+                    >
+                      Android APK ↓
                     </a>
                   )}
                   {project.github && project.github !== "#" && (
