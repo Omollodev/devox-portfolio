@@ -9,9 +9,6 @@ import barcode960 from "../assests/images/optimized/barcode-system-960.webp";
 import repair480 from "../assests/images/optimized/repair-tracker-480.webp";
 import repair640 from "../assests/images/optimized/repair-tracker-640.webp";
 import repair960 from "../assests/images/optimized/repair-tracker-960.webp";
-import portfolio480 from "../assests/images/optimized/portfolio-480.webp";
-import portfolio640 from "../assests/images/optimized/portfolio-640.webp";
-import portfolio960 from "../assests/images/optimized/portfolio-960.webp";
 import banking480 from "../assests/images/optimized/banking-system-480.webp";
 import banking640 from "../assests/images/optimized/banking-system-640.webp";
 import banking830 from "../assests/images/optimized/banking-system-830.webp";
@@ -43,7 +40,6 @@ const img = (small, medium, large, largeWidth, width, height) => ({
 const carWashImg = img(carWash480, carWash640, carWash960, 960, 960, 791);
 const barcodeImg = img(barcode480, barcode640, barcode960, 960, 960, 908);
 const repairTrackerImg = img(repair480, repair640, repair960, 960, 960, 504);
-const portfolioImg = img(portfolio480, portfolio640, portfolio960, 960, 960, 487);
 const bankingImg = img(banking480, banking640, banking830, 830, 830, 514);
 const votingImg = img(voting480, voting640, voting960, 960, 960, 540);
 const bluebirdImg = img(bluebird480, bluebird640, bluebird960, 960, 960, 493);
@@ -86,11 +82,10 @@ const projects = [
   {
     id: 2,
     title: "Unit Registration System (Zetech University)",
-    category: "Inventory & Tracking System",
+    category: "Full-Stack Application",
     description:
       "Student unit registration for Zetech University: a web admin dashboard, an Express API and an Android app that scans QR codes.",
     technologies: ["React", "TypeScript", "Express", "Android"],
-    github: "https://github.com/Omollodev/barcode-registration-system.git",
     live: "https://portal.devoxsec.com/",
     image: barcodeImg,
   },
@@ -119,8 +114,6 @@ const projects = [
     category: "Full-Stack Application",
     description:
       "A complete car wash management system with customer registration, service tracking, payment processing, and admin dashboard.",
-    github:
-      "https://github.com/Omollodev/car-detailing-workflow-management-system.git",
     live: "#",
     image: carWashImg,
   },
@@ -131,7 +124,6 @@ const projects = [
     description:
       "A comprehensive repair job tracking system for service centers tracking devices, status, and invoices.",
     technologies: ["React", "Django", "SQLite", "Bootstrap", "Chart.js"],
-    github: "https://github.com/Omollodev/repair-job-tracker.git",
     live: "#",
     image: repairTrackerImg,
   },
@@ -142,20 +134,8 @@ const projects = [
     description:
       "Legacy-style core banking system simulation with account management and transaction processing.",
     technologies: ["Java", "Spring Boot", "MySQL", "Thymeleaf"],
-    github: "https://github.com/Omollodev/Mobile-Loan-App.git",
     live: "#",
     image: bankingImg,
-  },
-  {
-    id: 5,
-    title: "Personal Portfolio Website",
-    category: "Web Development",
-    description:
-      "Professional portfolio website showcasing skills, projects, and resume.",
-    technologies: ["React", "CSS", "JavaScript"],
-    github: "https://github.com/Omollodev/Personal-portfolio-website",
-    live: "https://omollodev.github.io/Personal-portfolio-website/",
-    image: portfolioImg,
   },
 ];
 
