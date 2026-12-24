@@ -22,9 +22,9 @@ He builds full-stack applications, ships them through CI/CD, and reviews them fo
 
 ## Other projects (source on GitHub)
 
-- [Car Wash Management System](https://github.com/Omollodev/car-detailing-workflow-management-system): customer registration, service tracking, payment processing and an admin dashboard.
-- [Repair Job Tracker](https://github.com/Omollodev/repair-job-tracker): repair job tracking for service centres (devices, status, invoices). React, Django, SQLite, Bootstrap, Chart.js.
-- [Legacy Core Banking System](https://github.com/Omollodev/Mobile-Loan-App): core banking simulation with account management and transaction processing. Java, Spring Boot, MySQL, Thymeleaf.
+- Car Wash Management System: customer registration, service tracking, payment processing and an admin dashboard.
+- Repair Job Tracker: repair job tracking for service centres (devices, status, invoices). React, Django, SQLite, Bootstrap, Chart.js.
+- Legacy Core Banking System: core banking simulation with account management and transaction processing. Java, Spring Boot, MySQL, Thymeleaf.
 
 ## Contact
 
