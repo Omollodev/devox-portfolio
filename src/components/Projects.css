@@ -25,7 +25,7 @@
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, 1fr);
   gap: 2rem;
 }
 
@@ -275,4 +275,12 @@
   .projects-grid { grid-template-columns: 1fr; }
 }
 
-.project-status { display: inline-block; align-self: flex-start; margin: 0 0 0.6rem; padding: 0.15em 0.75em; border-radius: 100px; background: var(--coral-soft, rgba(232, 71, 60, 0.12)); color: var(--coral-text, #cf3428); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; }
+.project-logo { width: 40px; height: 40px; margin-right: 0.6rem; vertical-align: middle; }
+/* One project per row: picture on the left, details on the right */
+.project-image { height: auto; aspect-ratio: 2 / 1; }
+.project-image img { object-position: top; }
+@media (min-width: 769px) {
+  .project-card { display: grid; grid-template-columns: 3fr 2fr; column-gap: 2rem; align-content: center; }
+  .project-card > * { grid-column: 2; }
+  .project-card > .project-image { grid-column: 1; grid-row: 1 / span 3; align-self: center; margin: 0; }
+}
