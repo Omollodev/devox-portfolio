@@ -1,17 +1,8 @@
 import React, { useState } from "react";
 import "./Projects.css";
-import carWash480 from "../assests/images/optimized/car-wash-480.webp";
-import carWash640 from "../assests/images/optimized/car-wash-640.webp";
-import carWash960 from "../assests/images/optimized/car-wash-960.webp";
 import barcode480 from "../assests/images/optimized/barcode-system-480.webp";
 import barcode640 from "../assests/images/optimized/barcode-system-640.webp";
 import barcode960 from "../assests/images/optimized/barcode-system-960.webp";
-import repair480 from "../assests/images/optimized/repair-tracker-480.webp";
-import repair640 from "../assests/images/optimized/repair-tracker-640.webp";
-import repair960 from "../assests/images/optimized/repair-tracker-960.webp";
-import banking480 from "../assests/images/optimized/banking-system-480.webp";
-import banking640 from "../assests/images/optimized/banking-system-640.webp";
-import banking830 from "../assests/images/optimized/banking-system-830.webp";
 import voting480 from "../assests/images/optimized/voting-system-480.webp";
 import voting640 from "../assests/images/optimized/voting-system-640.webp";
 import voting960 from "../assests/images/optimized/voting-system-960.webp";
@@ -24,9 +15,7 @@ import devoxsec960 from "../assests/images/optimized/devoxsec-website-960.webp";
 import nutriscribe480 from "../assests/images/optimized/nutriscribe-480.webp";
 import nutriscribe640 from "../assests/images/optimized/nutriscribe-640.webp";
 import nutriscribe960 from "../assests/images/optimized/nutriscribe-960.webp";
-import dvs480 from "../assests/images/optimized/dvs-480.webp";
-import dvs640 from "../assests/images/optimized/dvs-640.webp";
-import dvs960 from "../assests/images/optimized/dvs-960.webp";
+import nutriscribeLogo from "../assests/images/optimized/nutriscribe-logo-96.webp";
 
 // Resized WebP screenshots: a small and a large variant, plus the intrinsic
 // size of the large one so the browser can reserve space before it loads.
@@ -37,17 +26,25 @@ const img = (small, medium, large, largeWidth, width, height) => ({
   height,
 });
 
-const carWashImg = img(carWash480, carWash640, carWash960, 960, 960, 791);
 const barcodeImg = img(barcode480, barcode640, barcode960, 960, 960, 908);
-const repairTrackerImg = img(repair480, repair640, repair960, 960, 960, 504);
-const bankingImg = img(banking480, banking640, banking830, 830, 830, 514);
 const votingImg = img(voting480, voting640, voting960, 960, 960, 540);
 const bluebirdImg = img(bluebird480, bluebird640, bluebird960, 960, 960, 493);
 const devoxsecImg = img(devoxsec480, devoxsec640, devoxsec960, 960, 960, 540);
-const nutriscribeImg = img(nutriscribe480, nutriscribe640, nutriscribe960, 960, 960, 540);
-const dvsImg = img(dvs480, dvs640, dvs960, 960, 960, 540);
+const nutriscribeImg = img(nutriscribe480, nutriscribe640, nutriscribe960, 960, 960, 480);
 
 const projects = [
+  {
+    id: 9,
+    title: "NutriScribe",
+    category: "Mobile & Web App",
+    description:
+      "Snap your lab report and NutriScribe explains each value in plain words, then plans meals from Kenyan foods you already buy. Use it in the browser or install the Android app.",
+    technologies: ["React Native", "REST API"],
+    live: "https://app.nutriscribe.devoxsec.com/",
+    apk: "https://app.nutriscribe.devoxsec.com/downloads/nutriscribe.apk",
+    image: nutriscribeImg,
+    logo: nutriscribeLogo,
+  },
   {
     id: 6,
     title: "Online Voting System",
@@ -69,17 +66,6 @@ const projects = [
     image: bluebirdImg,
   },
   {
-    id: 9,
-    title: "NutriScribe",
-    category: "Mobile & Web App",
-    description:
-      "A health-monitoring app that suggests meals from what is in your pantry. Use it in the browser or install the Android app.",
-    technologies: ["React Native", "REST API"],
-    live: "https://app.nutriscribe.devoxsec.com/",
-    apk: "https://app.nutriscribe.devoxsec.com/downloads/nutriscribe.apk",
-    image: nutriscribeImg,
-  },
-  {
     id: 2,
     title: "Unit Registration System (Zetech University)",
     category: "Full-Stack Application",
@@ -87,17 +73,8 @@ const projects = [
       "Student unit registration for Zetech University: a web admin dashboard, an Express API and an Android app that scans QR codes.",
     technologies: ["React", "TypeScript", "Express", "Android"],
     live: "https://portal.devoxsec.com/",
+    apk: "https://github.com/Omollodev/unitregistration-releases/releases/latest/download/unitregistration.apk",
     image: barcodeImg,
-  },
-  {
-    id: 10,
-    title: "DVS Contributions System",
-    category: "Full-Stack Application",
-    description:
-      "Digital Voluntary Contributions System for Harambee, welfare and group fundraising in Kenya, with M-Pesa payments. Launching soon at dvs.devoxsec.com.",
-    technologies: ["Django", "PostgreSQL", "React", "Flutter"],
-    status: "Coming soon",
-    image: dvsImg,
   },
   {
     id: 8,
@@ -108,42 +85,13 @@ const projects = [
     live: "https://devoxsec.com/",
     image: devoxsecImg,
   },
-  {
-    id: 1,
-    title: "Car Wash Management System",
-    category: "Full-Stack Application",
-    description:
-      "A complete car wash management system with customer registration, service tracking, payment processing, and admin dashboard.",
-    live: "#",
-    image: carWashImg,
-  },
-  {
-    id: 3,
-    title: "Repair Job Tracker",
-    category: "Job Management System",
-    description:
-      "A comprehensive repair job tracking system for service centers tracking devices, status, and invoices.",
-    technologies: ["React", "Django", "SQLite", "Bootstrap", "Chart.js"],
-    live: "#",
-    image: repairTrackerImg,
-  },
-  {
-    id: 4,
-    title: "Legacy Core Banking System",
-    category: "Financial Software",
-    description:
-      "Legacy-style core banking system simulation with account management and transaction processing.",
-    technologies: ["Java", "Spring Boot", "MySQL", "Thymeleaf"],
-    live: "#",
-    image: bankingImg,
-  },
 ];
 
 function Projects() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [showAll, setShowAll] = useState(false);
 
-  const INITIAL_VISIBLE = 6; // two rows on desktop (3-column grid)
+  const INITIAL_VISIBLE = 6;
 
   const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
@@ -202,7 +150,7 @@ function Projects() {
                     <img
                       src={image.src}
                       srcSet={image.srcSet}
-                      sizes="(max-width: 480px) calc(100vw - 5rem), (max-width: 768px) calc(100vw - 7rem), 380px"
+                      sizes="(max-width: 768px) calc(100vw - 5rem), 680px"
                       width={image.width}
                       height={image.height}
                       alt={`${project.title} screenshot`}
@@ -213,12 +161,14 @@ function Projects() {
                 )}
 
                 <div className="project-header">
-                  <h3 className="project-title">{project.title}</h3>
+                  <h3 className="project-title">
+                    {project.logo && (
+                      <img className="project-logo" src={project.logo} alt="" width="40" height="40" />
+                    )}
+                    {project.title}
+                  </h3>
                   <span className="project-category">{project.category}</span>
                 </div>
-                {project.status && (
-                  <p className="project-status">{project.status}</p>
-                )}
 
                 <p className="project-description">{project.description}</p>
 
