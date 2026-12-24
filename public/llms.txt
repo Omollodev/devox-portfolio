@@ -1,8 +1,12 @@
 # Devox Omollo
 
-> Devox Otieno Omollo is a full-stack developer, DevSecOps engineer and security researcher based in Ruiru, Kiambu, Kenya. He runs DevoxSec Technologies (https://devoxsec.com/), a software development and security company. This is his portfolio: https://portfolio.devoxsec.com/
+> Devox Otieno Omollo is a full-stack developer, DevSecOps engineer and security researcher based in Ruiru, Kiambu, Kenya. He builds secure web and mobile products and runs DevoxSec Technologies (https://devoxsec.com/), a software development and security company. Portfolio: https://portfolio.devoxsec.com/
 
-He builds full-stack applications, ships them through CI/CD, and reviews them for security with black-box and white-box testing. He is an active bug bounty hunter on Bugcrowd, working on web applications and Android APKs.
+He builds full-stack applications, ships them through CI/CD, and attacks his own work with black-box and white-box testing before anyone else can. He is an active bug bounty hunter on Bugcrowd, hunting vulnerabilities in web applications and Android APKs.
+
+## Photo
+
+![Devox Otieno Omollo](https://portfolio.devoxsec.com/public/devox-omollo.jpg)
 
 ## Skills
 
@@ -13,16 +17,15 @@ He builds full-stack applications, ships them through CI/CD, and reviews them fo
 
 ## Live projects
 
-- [Online Voting System](https://voting.devoxsec.com/): online voting for KCA University student elections. Students register with their university email and verify their phone number by SMS OTP before voting; admins manage positions, candidates and results. Django, PostgreSQL on Supabase, deployed on Vercel.
-- [Bluebird Hotel Management System](https://bluebird.devoxsec.com/): online booking and management system for BlueBird Hotel in Nairobi, with a staff back office. Django, Bootstrap 5, PostgreSQL.
-- [NutriScribe](https://app.nutriscribe.devoxsec.com/): explains lab report values in plain words and plans meals from Kenyan foods. Web app, plus an Android APK at https://app.nutriscribe.devoxsec.com/downloads/nutriscribe.apk.
+- [Online Voting System](https://voting.devoxsec.com/): secure online voting for KCA University student elections. Students register with their university email and verify their phone by SMS OTP before they can vote; admins manage positions, candidates and results. Built with Django and PostgreSQL on Supabase, deployed on Vercel.
+- [Bluebird Hotel Management System](https://bluebird.devoxsec.com/): online booking and management system for BlueBird Hotel in Nairobi, with a full staff back office. Built with Django, Bootstrap 5 and PostgreSQL.
+- [NutriScribe](https://app.nutriscribe.devoxsec.com/): turns lab report values into plain-language explanations and plans meals from Kenyan foods. Web app, plus an Android APK at https://app.nutriscribe.devoxsec.com/downloads/nutriscribe.apk.
 - [Unit Registration System (Zetech University)](https://portal.devoxsec.com/): student unit registration with a React and TypeScript admin dashboard, an Express API and an Android QR-scanner app. Android APK: https://github.com/Omollodev/unitregistration-releases/releases/latest/download/unitregistration.apk
-- [DevoxSec Technologies website](https://devoxsec.com/): company website for DevoxSec Technologies.
+- [DevoxSec Technologies website](https://devoxsec.com/): the company website of DevoxSec Technologies.
 
 ## Contact
 
 - Email: info@devoxsec.com
-- Phone: +254 713 318 602
 - GitHub: https://github.com/Omollodev
 - LinkedIn: https://www.linkedin.com/in/devox-omollo-7452b928b/
 - Bugcrowd: https://bugcrowd.com/h/Th4_Hunt3r
